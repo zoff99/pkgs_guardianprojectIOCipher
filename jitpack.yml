@@ -6,6 +6,6 @@ install:
    - id -a
    - ls -al
    - rm -Rfv ~/.m2/
-   - unzip local_maven_iocipher_1.0.40.zip
+   - unzip local_maven_iocipher_1.0.41.zip
    - mv -v .m2 ~/
 
